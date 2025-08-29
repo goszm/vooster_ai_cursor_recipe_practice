@@ -1,0 +1,2 @@
+# vooster_ai_cursor_recipe_practice
+practice
